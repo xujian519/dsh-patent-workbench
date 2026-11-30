@@ -31,6 +31,7 @@ const BUILD_ID = readBuildId()
 const EXTERNALS = [
   'react',
   'react/jsx-runtime',
+  'react-dom',
   'react-dom/client',
   '@deepseek-ai/cordis',
   '@deepseek-ai/dsh-client-runtime',
